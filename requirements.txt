@@ -1,0 +1,5 @@
+streamlit
+cryptography
+python-dotenv
+pandas
+plotly
